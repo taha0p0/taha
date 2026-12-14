@@ -102,7 +102,7 @@ jobs:
           workdir: .
           buildozer_version: stable
           
-          image: kivy/buildozer@sha256:75a1ed9d378489eb281733ae61b1e144ce45443c12c6f424f5d847623e28fc68
+          image: ghcr.io/kivy/buildozer@sha256:75a1ed9d378489eb281733ae61b1e144ce45443c12c6f424f5d847623e28fc68
           pull_image: false
 
       - name: Show APK outputs
