@@ -36,6 +36,11 @@ orientation = portrait
 # (bool) Indicate if the application should be fullscreen or not
 fullscreen = 0
 
+
+- name: Build with Buildozer
+  uses: ArtemSBulgakov/buildozer-action@v1
+  with:
+    image: kivy/buildozer:stable   # به جای latest از stable استفاده کنید
 #------------------------------------------------------------------------------
 # Android specific
 #------------------------------------------------------------------------------
