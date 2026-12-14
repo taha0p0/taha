@@ -1,5 +1,5 @@
 name: Shipit Cloud Build
-image: kivy/buildozer:stable
+
 on:
   push:
     branches: [ main, master ]
@@ -101,6 +101,9 @@ jobs:
           command: buildozer -v android debug
           workdir: .
           buildozer_version: stable
+          
+          image: kivy/buildozer:latest
+          pull_image: false
 
       - name: Show APK outputs
         if: always()
